@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Arraigado</title>
+    <link rel="icon" type="image/png" href="static/img/logo.png"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="static/css/global.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <div class="brand-icon">
+                <img src="static/img/logo.png" alt="Arraigado"
+                    style="width:36px; height:36px; object-fit:cover; object-position:center; border-radius:50%; transform:scale(1.4);" />
+            </div>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir navegación">
+            <span class="toggler-icon"></span>
+            <span class="toggler-icon"></span>
+            <span class="toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                <li class="nav-item">
+                    <a class="nav-link" href="templates/comandos.html">Comandos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="templates/plataformas.html">Plataformas</a>
+                </li>
+                <li class="nav-item ms-lg-2">
+                    <a class="btn btn-premium" href="templates/premium.html">
+                        <span>✦</span> Premium
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="page-wrapper">
+
+    <!-- HERO -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="hero-eyebrow">
+                        <span class="dot"></span>
+                        Disponible en WhatsApp · Telegram · Discord
+                    </div>
+                    <h1 class="hero-title">
+                        Tu asistente<br>
+                        <span class="gradient-text">siempre activo</span><br>
+                        en el chat
+                    </h1>
+                    <p class="hero-subtitle">
+                        Arraigado automatiza tus tareas digitales directamente desde la mensajería. Descarga videos, crea stickers, convierte archivos y más — todo con un simple comando.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="templates/comandos.html" class="btn-main">
+                            ⚡ Ver comandos
+                        </a>
+                        <a href="templates/plataformas.html" class="btn-outline">
+                            Explorar plataformas →
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">96%</span>
+                            <span class="stat-label">Aceptación</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">3</span>
+                            <span class="stat-label">Plataformas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">25+</span>
+                            <span class="stat-label">Comandos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="terminal-card">
+                        <div class="terminal-bar">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">arraigado-bot ~ terminal</span>
+                        </div>
+                        <div class="terminal-body" id="terminalBody"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider"/>
+
+    <!-- FUNCIONES -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">¿Qué puede hacer?</span>
+                <h2 class="section-title">Todo desde el chat,<br>sin apps adicionales</h2>
+                <p class="section-sub mx-auto">
+                    Identificamos las tareas más frecuentes de los usuarios en grupos de mensajería y las centralizamos en un solo bot.
+                </p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon violet">📥</div>
+                    <div class="feature-title">Descarga multimedia</div>
+                    <p class="feature-desc">Descarga videos y audio de YouTube, TikTok, Instagram y más usando el comando <code>!dl</code>.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon blue">🖼️</div>
+                    <div class="feature-title">Creación de stickers</div>
+                    <p class="feature-desc">Convierte cualquier imagen o GIF en sticker al instante con <code>!sticker</code>. Sin apps externas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon green">🎵</div>
+                    <div class="feature-title">Extracción de audio</div>
+                    <p class="feature-desc">Obtén el MP3 de cualquier video con <code>!mp3</code>. Calidad 320kbps directo al chat.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon amber">🤖</div>
+                    <div class="feature-title">IA integrada</div>
+                    <p class="feature-desc">Resúmenes, preguntas, traducciones y generación de contenido usando inteligencia artificial.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon violet">📄</div>
+                    <div class="feature-title">Conversión de archivos</div>
+                    <p class="feature-desc">PDF a Word, imagen a PDF, video a GIF. Conversiones frecuentes en un solo mensaje.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon blue">🎮</div>
+                    <div class="feature-title">Entretenimiento grupal</div>
+                    <p class="feature-desc">Minijuegos, trivias y dinámicas interactivas para animar grupos y comunidades digitales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider"/>
+
+    <!-- DATOS DE LA INVESTIGACIÓN -->
+    <section class="section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <span class="section-eyebrow">Respaldado por datos</span>
+                    <h2 class="section-title">Investigado con usuarios reales</h2>
+                    <p class="section-sub">
+                        Aplicamos una metodología Design Thinking con encuestas a 25 usuarios y sesiones de focus group para validar cada funcionalidad del bot.
+                    </p>
+                </div>
+                <div class="col-lg-7">
+                    <div class="stat-bar-row">
+                        <span class="stat-bar-label">Uso de WhatsApp diario</span>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-fill" data-width="100%"></div>
+                        </div>
+                        <span class="stat-bar-pct">100%</span>
+                    </div>
+                    <div class="stat-bar-row">
+                        <span class="stat-bar-label">Aceptación del bot</span>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-fill" data-width="96%"></div>
+                        </div>
+                        <span class="stat-bar-pct">96%</span>
+                    </div>
+                    <div class="stat-bar-row">
+                        <span class="stat-bar-label">Interés en descargas</span>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-fill" data-width="80%"></div>
+                        </div>
+                        <span class="stat-bar-pct">80%</span>
+                    </div>
+                    <div class="stat-bar-row">
+                        <span class="stat-bar-label">Valoración stickers (4-5/5)</span>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-fill" data-width="84%"></div>
+                        </div>
+                        <span class="stat-bar-pct">84%</span>
+                    </div>
+                    <div class="stat-bar-row">
+                        <span class="stat-bar-label">Lo recomendarían</span>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-fill" data-width="72%"></div>
+                        </div>
+                        <span class="stat-bar-pct">72%</span>
+                    </div>
+                    <div class="stat-bar-row">
+                        <span class="stat-bar-label">Lo agregarían a grupos</span>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-fill" data-width="64%"></div>
+                        </div>
+                        <span class="stat-bar-pct">64%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider"/>
+
+    <!-- CTA FINAL -->
+    <section class="section text-center">
+        <div class="container">
+            <span class="section-eyebrow">Empieza ahora</span>
+            <h2 class="section-title mb-3">¿Listo para probar Arraigado?</h2>
+            <p class="section-sub mx-auto mb-5">
+                Agrega el bot a tu grupo o chat personal y empieza a usar todos los comandos gratis. Sin registros, sin apps.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="templates/plataformas.html" class="btn-main">Elegir plataforma ⚡</a>
+                <a href="templates/premium.html" class="btn-outline">Ver planes Premium</a>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <div class="brand-icon">⚡</div>
+                    <span class="brand-name">Arraigado</span>
+                </div>
+                <p class="footer-desc">Bot multifuncional para WhatsApp, Telegram y Discord. Automatiza tu vida digital desde el chat.</p>
+                <div class="footer-platforms mt-3">
+                    <span class="platform-badge">WhatsApp</span>
+                    <span class="platform-badge">Telegram</span>
+                    <span class="platform-badge">Discord</span>
+                </div>
+            </div>
+            <div class="footer-links-group">
+                <h6 class="footer-heading">Producto</h6>
+                <ul class="footer-links">
+                    <li><a href="templates/comandos.html">Comandos</a></li>
+                    <li><a href="templates/plataformas.html">Plataformas</a></li>
+                    <li><a href="templates/premium.html">Premium</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h6 class="footer-heading">Proyecto</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Acerca de</a></li>
+                    <li><a href="#">Metodología</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Arraigado — Proyecto Universitario · Diseño de Productos y Servicios</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="static/js/global.js"></script>
+</body>
+</html>

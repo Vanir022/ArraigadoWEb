@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Arraigado</title>
+    <link rel="icon" type="image/png" href="../static/img/logo.png"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="../static/css/global.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+            <div class="brand-icon">
+                <img src="../static/img/logo.png" alt="Arraigado"
+                    style="width:36px; height:36px; object-fit:cover; object-position:center; border-radius:50%; transform:scale(1.4);" />
+            </div>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir navegación">
+            <span class="toggler-icon"></span>
+            <span class="toggler-icon"></span>
+            <span class="toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                <li class="nav-item">
+                    <a class="nav-link" href="comandos.html">Comandos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="plataformas.html">Plataformas</a>
+                </li>
+                <li class="nav-item ms-lg-2">
+                    <a class="btn btn-premium" href="premium.html">
+                        <span>✦</span> Premium
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="page-wrapper">
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-eyebrow">✦ Planes</span>
+            <h1 class="section-title">Elige tu plan</h1>
+            <p class="section-sub mx-auto">
+                Arraigado es gratuito para funciones básicas. Con Premium accedes a mayor velocidad, descargas ilimitadas y funciones exclusivas.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 20px;">
+        <div class="container">
+            <div class="pricing-grid">
+
+                <!-- FREE -->
+                <div class="pricing-card">
+                    <div class="plan-name">Gratis</div>
+                    <div class="plan-price">S/ 0</div>
+                    <div class="plan-period">para siempre</div>
+
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> 5 descargas de video por día</li>
+                        <li><span class="check">✓</span> Creación de stickers</li>
+                        <li><span class="check">✓</span> Extracción de audio MP3</li>
+                        <li><span class="check">✓</span> Comandos de IA básicos</li>
+                        <li><span class="check">✓</span> Trivia y juegos grupales</li>
+                        <li><span class="cross">✗</span> Descarga sin límites</li>
+                        <li><span class="cross">✗</span> Mayor velocidad de procesamiento</li>
+                        <li><span class="cross">✗</span> Funciones exclusivas Premium</li>
+                        <li><span class="cross">✗</span> Soporte prioritario</li>
+                    </ul>
+
+                    <a href="plataformas.html" class="btn-plan ghost">Empezar gratis</a>
+                </div>
+
+                <!-- PREMIUM -->
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">✦ Más popular</div>
+                    <div class="plan-name" style="color:var(--violet-light)">Premium</div>
+                    <div class="plan-price" style="background:linear-gradient(135deg,var(--violet-light),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">S/ 9</div>
+                    <div class="plan-period">por mes · cancela cuando quieras</div>
+
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> <strong>Descargas ilimitadas</strong></li>
+                        <li><span class="check">✓</span> Procesamiento prioritario (3× más rápido)</li>
+                        <li><span class="check">✓</span> Archivos hasta 200 MB</li>
+                        <li><span class="check">✓</span> IA avanzada con contexto</li>
+                        <li><span class="check">✓</span> Packs de stickers personalizados</li>
+                        <li><span class="check">✓</span> Generación de imágenes con IA</li>
+                        <li><span class="check">✓</span> Resúmenes de artículos ilimitados</li>
+                        <li><span class="check">✓</span> Soporte prioritario 24/7</li>
+                    </ul>
+
+                    <a href="#" class="btn-plan violet">Obtener Premium ✦</a>
+                </div>
+
+                <!-- ENTERPRISE -->
+                <div class="pricing-card">
+                    <div class="plan-name">Empresas</div>
+                    <div class="plan-price">S/ 29</div>
+                    <div class="plan-period">por mes · por grupo o servidor</div>
+
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> Todo lo de Premium</li>
+                        <li><span class="check">✓</span> Múltiples grupos o servidores</li>
+                        <li><span class="check">✓</span> Panel de administración</li>
+                        <li><span class="check">✓</span> Comandos personalizados</li>
+                        <li><span class="check">✓</span> API privada de acceso</li>
+                        <li><span class="check">✓</span> Estadísticas de uso</li>
+                        <li><span class="check">✓</span> Integración con sistemas propios</li>
+                        <li><span class="check">✓</span> Soporte dedicado</li>
+                    </ul>
+
+                    <a href="#" class="btn-plan ghost">Contactar →</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider"/>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">Preguntas frecuentes</span>
+                <h2 class="section-title">¿Tienes dudas?</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="accordion accordion-flush" id="faqAccordion">
+
+                        <div class="accordion-item" style="background:var(--bg-card);border:1px solid var(--border-light);border-radius:var(--radius-md)!important;margin-bottom:10px;">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" style="background:transparent;color:var(--text-primary);font-size:.9rem;font-weight:600;border-radius:var(--radius-md)!important;">
+                                    ¿Puedo cancelar Premium en cualquier momento?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color:var(--text-secondary);font-size:.875rem;">
+                                    Sí. Puedes cancelar tu suscripción en cualquier momento desde la configuración de tu cuenta. El acceso Premium se mantiene activo hasta el final del período pagado.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" style="background:var(--bg-card);border:1px solid var(--border-light);border-radius:var(--radius-md)!important;margin-bottom:10px;">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" style="background:transparent;color:var(--text-primary);font-size:.9rem;font-weight:600;border-radius:var(--radius-md)!important;">
+                                    ¿El plan gratuito tiene límite de comandos?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color:var(--text-secondary);font-size:.875rem;">
+                                    Solo la descarga de videos está limitada a 5 por día. El resto de comandos (stickers, IA básica, audio, juegos) son ilimitados en el plan gratuito.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" style="background:var(--bg-card);border:1px solid var(--border-light);border-radius:var(--radius-md)!important;margin-bottom:10px;">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" style="background:transparent;color:var(--text-primary);font-size:.9rem;font-weight:600;border-radius:var(--radius-md)!important;">
+                                    ¿Funciona en grupos grandes de WhatsApp?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color:var(--text-secondary);font-size:.875rem;">
+                                    Sí. Arraigado está optimizado para funcionar en grupos de cualquier tamaño. El bot responde a comandos de cualquier miembro del grupo automáticamente.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" style="background:var(--bg-card);border:1px solid var(--border-light);border-radius:var(--radius-md)!important;margin-bottom:10px;">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" style="background:transparent;color:var(--text-primary);font-size:.9rem;font-weight:600;border-radius:var(--radius-md)!important;">
+                                    ¿Cómo se paga el plan Premium?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color:var(--text-secondary);font-size:.875rem;">
+                                    Actualmente aceptamos pagos vía Yape, Plin y transferencia bancaria para Perú. Próximamente integraremos tarjetas de crédito y débito internacionales.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <div class="brand-icon">⚡</div>
+                    <span class="brand-name">Arraigado</span>
+                </div>
+                <p class="footer-desc">Bot multifuncional para WhatsApp, Telegram y Discord. Automatiza tu vida digital desde el chat.</p>
+                <div class="footer-platforms mt-3">
+                    <span class="platform-badge">WhatsApp</span>
+                    <span class="platform-badge">Telegram</span>
+                    <span class="platform-badge">Discord</span>
+                </div>
+            </div>
+            <div class="footer-links-group">
+                <h6 class="footer-heading">Producto</h6>
+                <ul class="footer-links">
+                    <li><a href="comandos.html">Comandos</a></li>
+                    <li><a href="plataformas.html">Plataformas</a></li>
+                    <li><a href="premium.html">Premium</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h6 class="footer-heading">Proyecto</h6>
+                <ul class="footer-links">
+                    <li><a href="#">Acerca de</a></li>
+                    <li><a href="#">Metodología</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Arraigado — Proyecto Universitario · Diseño de Productos y Servicios</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../static/js/global.js"></script>
+
+<style>
+.accordion-button::after { filter: invert(0.6); }
+.accordion-button:not(.collapsed) { box-shadow: none; color: var(--violet-light) !important; }
+</style>
+</body>
+</html>

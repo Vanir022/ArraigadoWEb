@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arraigado</title>
+    <link rel="icon" type="image/png" href="../static/img/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800;900&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../static/css/global.css" />
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <div class="brand-icon">
+                    <img src="../static/img/logo.png" alt="Arraigado"
+                        style="width:36px; height:36px; object-fit:cover; object-position:center; border-radius:50%; transform:scale(1.4);" />
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir navegación">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link" href="comandos.html">Comandos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="plataformas.html">Plataformas</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-premium" href="premium.html">
+                            <span>✦</span> Premium
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-wrapper">
+
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-eyebrow">Referencia completa</span>
+                <h1 class="section-title">Comandos disponibles</h1>
+                <p class="section-sub mx-auto">
+                    Todos los comandos funcionan enviando el prefijo al chat. Los puntos de colores indican en qué
+                    plataforma está disponible cada comando.
+                </p>
+                <div class="d-flex justify-content-center gap-3 mt-3 flex-wrap"
+                    style="font-size:.8rem; color: var(--text-muted);">
+                    <span><span style="color:#25d366">●</span> WhatsApp</span>
+                    <span><span style="color:#29b6f6">●</span> Telegram</span>
+                    <span><span style="color:#5865f2">●</span> Discord</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 20px;">
+            <div class="container">
+
+                <!-- Search -->
+                <div class="search-bar">
+                    <svg class="search-icon" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                    <input type="text" id="cmdSearch" placeholder="Buscar comando..." />
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="category-tabs justify-content-center">
+                    <button class="cat-tab active" data-cat="all">Todos</button>
+                    <button class="cat-tab" data-cat="descarga">📥 Descarga</button>
+                    <button class="cat-tab" data-cat="media">🖼️ Media</button>
+                    <button class="cat-tab" data-cat="ia">🤖 IA</button>
+                    <button class="cat-tab" data-cat="info">ℹ️ Info</button>
+                    <button class="cat-tab" data-cat="fun">🎮 Diversión</button>
+                </div>
+
+                <!-- Commands List -->
+                <div class="cmd-grid">
+
+                    <!-- DESCARGA -->
+                    <div class="cmd-row" data-cat="descarga">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.ds [url]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Descargar video</div>
+                                <div class="cmd-desc">Descarga videos de YouTube, TikTok, Instagram, Facebook y más.
+                                </div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cmd-row" data-cat="descarga">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.mp3 [url]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Extraer audio MP3</div>
+                                <div class="cmd-desc">Obtén el audio de cualquier video en formato MP3 a 320kbps.</div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cmd-row" data-cat="descarga">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.img [url]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Descargar imagen</div>
+                                <div class="cmd-desc">Descarga imágenes de Instagram, Pinterest y otras redes sociales.
+                                </div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MEDIA -->
+                    <div class="cmd-row" data-cat="media">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.s</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Crear sticker</div>
+                                <div class="cmd-desc">Convierte la imagen o GIF adjunto en un sticker para el chat.
+                                </div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cmd-row" data-cat="media">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.gif [url]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Video a GIF</div>
+                                <div class="cmd-desc">Convierte un video corto a formato GIF animado.</div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cmd-row" data-cat="media">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.pdf [archivo]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Convertir a PDF</div>
+                                <div class="cmd-desc">Convierte documentos Word o imágenes a formato PDF.</div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- IA -->
+                    <div class="cmd-row" data-cat="ia">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.ai [pregunta]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Pregunta a la IA</div>
+                                <div class="cmd-desc">Obtén respuestas inteligentes, resúmenes y explicaciones con IA.
+                                </div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cmd-row" data-cat="ia">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.resumen [url]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Resumir artículo</div>
+                                <div class="cmd-desc">Genera un resumen estructurado de cualquier enlace web.</div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cmd-row" data-cat="ia">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.traducir [texto]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Traducir texto</div>
+                                <div class="cmd-desc">Traduce cualquier texto al español o al idioma que indiques.</div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- INFO -->
+                    <div class="cmd-row" data-cat="info">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.menu</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Lista de comandos</div>
+                                <div class="cmd-desc">Muestra todos los comandos disponibles con ejemplos de uso.</div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cmd-row" data-cat="info">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.ping</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Estado del bot</div>
+                                <div class="cmd-desc">Verifica si el bot está activo y muestra la latencia de respuesta.
+                                </div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FUN -->
+                    <div class="cmd-row" data-cat="fun">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.quiz</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Trivia grupal</div>
+                                <div class="cmd-desc">Inicia una dinámica de preguntas y respuestas para el grupo.</div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cmd-row" data-cat="fun">
+                        <div class="cmd-card">
+                            <span class="cmd-badge">.dado [N]</span>
+                            <div class="cmd-info">
+                                <div class="cmd-title">Lanzar dado</div>
+                                <div class="cmd-desc">Lanza un dado de N caras para resolver decisiones o juegos en el
+                                    grupo.</div>
+                            </div>
+                            <div class="cmd-platforms">
+                                <span class="plt-dot wa" title="WhatsApp"></span>
+                                <span class="plt-dot tg" title="Telegram"></span>
+                                <span class="plt-dot dc" title="Discord"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div class="brand-icon">⚡</div>
+                        <span class="brand-name">Arraigado</span>
+                    </div>
+                    <p class="footer-desc">Bot multifuncional para WhatsApp, Telegram y Discord. Automatiza tu vida digital desde el chat.</p>
+                    <div class="footer-platforms mt-3">
+                        <span class="platform-badge">WhatsApp</span>
+                        <span class="platform-badge">Telegram</span>
+                        <span class="platform-badge">Discord</span>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h6 class="footer-heading">Producto</h6>
+                    <ul class="footer-links">
+                        <li><a href="comandos.html">Comandos</a></li>
+                        <li><a href="plataformas.html">Plataformas</a></li>
+                        <li><a href="premium.html">Premium</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h6 class="footer-heading">Proyecto</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Acerca de</a></li>
+                        <li><a href="#">Metodología</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Arraigado — Proyecto Universitario · Diseño de Productos y Servicios</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../static/js/global.js"></script>
+</body>
+
+</html>
